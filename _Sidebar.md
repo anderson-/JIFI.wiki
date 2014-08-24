@@ -6,7 +6,7 @@
 - Sensores
 - Comunicação
 
-**Interface de programação (JIFI)**
+[**Interface de programação (JIFI)**](https://github.com/anderson-/JIFI/wiki/Interface)
 - [Manual de uso](https://github.com/anderson-/JIFI/wiki/Manual-de-Uso-da-Interface)
 - Documentação
 - Plugins
