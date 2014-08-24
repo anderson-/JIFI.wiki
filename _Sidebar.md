@@ -1,6 +1,6 @@
 [**Home**](https://github.com/anderson-/JIFI/wiki)
 
-[**Robô F**](https://github.com/anderson-/JIFI/wiki/RoboF)
+[**Robô F**](https://github.com/anderson-/JIFI/wiki/Rob%C3%B4-F)
 - Mecânica
 - Eletrônica
 - Sensores
