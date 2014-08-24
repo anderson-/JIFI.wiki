@@ -13,4 +13,6 @@
 
 [**Cursos**](https://github.com/anderson-/JIFI/wiki/Apostila)
 
+[**Downloads**](https://github.com/anderson-/JIFI/wiki/Downloads)
+
 [**Sobre**](https://github.com/anderson-/JIFI/wiki/Sobre)
