@@ -10,3 +10,11 @@ O Robô F é um projeto completo que visa desenvolver uma metodologia de ensino/
 4. [[Apostila para cursos|Apostila]]
 5. [[Documentação do código|Documentação do Código]]
 6. [[Link de contato para eventuais dúvidas|Sobre]]
+
+***
+<table>
+<tr>
+  <td><img src="https://github.com/anderson-/JIFI/blob/master/src/resources/logos/dainf.png" alt="PETECO" height="30"></td>
+  <td align="center" width=100%><img src="https://github.com/anderson-/JIFI/blob/master/src/resources/logos/peteco.png" alt="DAINF" height="30"></td>
+  <td><img src="https://github.com/anderson-/JIFI/blob/master/src/resources/logos/utfpr.png" alt="UTFPR" height="30"></td>
+</tr>
