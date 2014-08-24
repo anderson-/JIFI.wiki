@@ -11,9 +11,7 @@
 - Documentação
 - Plugins
 
-**Ensino**
-- Oficinas
-- [Apostila](https://github.com/anderson-/JIFI/wiki/Apostila)
+[**Ensino**](https://github.com/anderson-/JIFI/wiki/Apostila)
 
 [**Downloads**](https://github.com/anderson-/JIFI/wiki/Downloads)
 - [Tutoriais](https://github.com/anderson-/JIFI/wiki/Downloads#tutoriais)
