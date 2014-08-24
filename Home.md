@@ -1,4 +1,4 @@
-<img src="wiki/imagens/modelo3d.png" alt="" width=100%>
+<img src="https://github.com/anderson-/JIFI/tree/master/wiki/imagens/modelo3d.png" alt="" width=100%>
 
 Bem vindo a página do Robô F. Aqui você encontrará todo o material necessário para fazer e utilizar o robô, além das novidades no projeto. Mantemos também a página [PETECO - RoboFUN](http://dainf.ct.utfpr.edu.br/peteco/cursos/robotica/) com fotos e vídeos das oficinas e cursos que ministramos.
 
