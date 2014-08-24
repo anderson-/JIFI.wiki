@@ -14,5 +14,8 @@
 [**Cursos**](https://github.com/anderson-/JIFI/wiki/Apostila)
 
 [**Downloads**](https://github.com/anderson-/JIFI/wiki/Downloads)
+* [Tutoriais](https://github.com/anderson-/JIFI/wiki/Downloads#tutoriais)
+* [Software](https://github.com/anderson-/JIFI/wiki/Downloads#software)
+* [Hardware](https://github.com/anderson-/JIFI/wiki/Downloads#hardware)
 
 [**Sobre**](https://github.com/anderson-/JIFI/wiki/Sobre)
