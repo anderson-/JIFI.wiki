@@ -8,8 +8,8 @@
 
 [**Interface de programação (JIFI)**](https://github.com/anderson-/JIFI/wiki/Interface)
 - [Manual de uso](https://github.com/anderson-/JIFI/wiki/Manual-de-Uso-da-Interface)
-- Documentação
-- Plugins
+- [Documentação](https://github.com/anderson-/JIFI/wiki/Downloads#doc)
+- [Plugins](https://github.com/anderson-/JIFI/wiki/Downloads#plugin)
 
 [**Ensino**](https://github.com/anderson-/JIFI/wiki/Apostila)
 
