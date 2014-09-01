@@ -1,4 +1,4 @@
-O ambiente de programação do RoboF visa ser familiar a programadores experientes e também intuitivo para quem está iniciando a programar. Os slides listados abaixo propõem uma sequência de tópicos a serem abordados durante as aulas. Evidentemente, cada turma tem um ritmo, para isto diversos exercícios extras existem para reforçar etapas necessárias.
+O ambiente de programação do RoboF visa ser familiar a desenvolvedores de software experientes e também intuitivo para quem está iniciando a programar. Os slides listados abaixo propõem uma sequência de tópicos a serem abordados durante as aulas. Evidentemente, cada turma tem um ritmo, para isto diversos exercícios extras existem para reforçar etapas necessárias.
 
 ## Material Didático
 
@@ -11,7 +11,14 @@ O ambiente de programação do RoboF visa ser familiar a programadores experient
 **[Slide 3](https://www.dropbox.com/s/mq1he4bgzxc3dvo/Aula%203%20-%2026-05%20%281%29.pdf)**
 
 ##Preparação das Aulas
+Todos os computadores utilizados no curso devem ter o ambiente de programação, a apostila e os slides em local de fácil acesso pelos alunos. Alguns problemas possuem um ambiente de simulação específico, estes devem ser acessíveis pelos alunos também.
 
+Existem diversas formas de resolver cada exercício, o professor deve saber como resolver cada exercício de pelo menos uma forma. Além disso, a experiência de programar no ambiente não deve ser negligenciada.
+
+Nos problemas mais complexos que usam o robô físico, as variações devido devem ser conhecidas...
+
+### Em construção
+Diversos problemas resolvidos são disponibilizados junto ao ambiente de programação
 
 A abordagem de ensino evoluiu de experiências de ensino a alunos do ensino médio e de graduação.
 
