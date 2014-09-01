@@ -20,7 +20,7 @@ No diagrama acima é apresentado o relacionamento entre os comandos A, B e C, re
 # Bloco de comandos
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/bloco.png)
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/condicional.png)
-![](https://github.com/anderson-/JIFI/blob/master/wiki/imag/doc/função.png)
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/função.png)
 # Parser
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/parser.png)
 # Interpretador
