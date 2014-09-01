@@ -1,5 +1,5 @@
 # JIFI
-JIFI é um interpretador de fluxogramas interativo de código aberto feito em Java, seu objetivo é auxiliar o ensino de lógica de programação. A [linguagem visual](http://en.wikipedia.org/wiki/Visual_programming_language) foi criada com tipagem dinâmica, como JavaScript, e sendo estruturalmente igual a outras como C e Java, porém sem elementos sintáticos, permitindo que códigos escritos nessas linguagens possam ser facilmente portados para o JIFI e vice-versa.
+JIFI é um interpretador de fluxogramas interativo de código aberto feito em Java, seu objetivo é auxiliar o ensino de lógica de programação. A [linguagem visual](http://en.wikipedia.org/wiki/Visual_programming_language) foi criada com tipagem dinâmica, assim como o JavaScript, e sendo estruturalmente similar ao C e Java. Apesar de não conter elementos sintáticos, o JIFI utiliza um analisador sintático que permite converter um programa escrito nessas linguagens em fluxograma e vice-versa, permitindo que códigos já existentes sejam portados para o JIFI com poucas alterações. Isso possibilita o usuário visualizar o mesmo programa de duas formas diferentes, e aos poucos se acostumar com elementos sintáticos e linguagens mais convencionais.
 Durante a edição do fluxograma é exibido um painel lateral, o qual lista os comandos disponíveis para uso. O usuário clica para selecionar um comando pode inclui-lo no código clicando uma segunda vez, na posição desejada.
 
 # Estrutura de um fluxograma
@@ -18,7 +18,7 @@ No diagrama acima é apresentado o relacionamento entre os comandos A, B e C, re
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/função.png)
 
 # Comandos
-O funcionamento interno dos comandos utiliza um sistema de execução que necessita de duas funções para funcionar. `public void begin()` é responsável por inicializar o comando, em seguida `public boolean perform()` indica se o comando foi executado com sucesso, retornando `false` enquanto o comando estiver em execução, uma pausa de aproximadamente 5ms é inserida entre as chamadas desta função até que a mesma retorne `true`, ou uma exceção seja lançada.
+O funcionamento interno dos comandos utiliza um sistema de execução que necessita de duas funções para funcionar. `public void begin()` é responsável por inicializar o comando, em seguida `public boolean perform()` indica se o comando foi executado com sucesso, retornando `false` enquanto o comando estiver em execução, uma pausa de aproximadamente 5ms é inserida entre as chamadas desta função até que a mesma retorne `true`, ou uma exceção seja lançada. Ambas as funções recebem recursos globais armazenados pelo interpretador, esses recursos permitem que cada comando possa ser autônomo durante sua execução, simplificando o interpretador e tornando o JIFI modular, com suporte a comandos intercambiáveis.
 
 ## Bloco de comandos
 O JIFI, durante a execução do código, utiliza escopo dinâmico, onde o final do bloco de comandos ou função, indica o fim da vida util dos identificadores (variáveis) declarados dentro do mesmo. Essa técnica foi implementada adicionado-se um comando que marca o final da lista duplamente encadeada, este elemento tem o papel de reiniciar o escopo de nomes de variaveis.
@@ -26,11 +26,17 @@ O JIFI, durante a execução do código, utiliza escopo dinâmico, onde o final 
 
 Este método permite a verificação de escopo de forma automática durante a execução, onde uma exceção é lançada caso um estado inválido seja identificado. Laços de repetição também se beneficiam dessa estrutura, que torna simples a construção dos mesmos, durante a chamada da função `public void begin()` o fluxo de execução é direcionado à sub-lista de acordo com o resultado da expreção booleana, e redirecionado ao comando de repetição pelo comando delimitador final.
 
-## Condicional
+O elemento condicional, como representado a baixo, é composto de dois blocos, verdadeiro e falso, e possui funcionamento análogo aos laços de repetição.
+
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/condicional.png)
+
+# Interpretador
+O interpretador da linguagem visual é responsável por executar cada comando no tempo apropriado e com os devidos recursos, de acordo com os parâmetros definidos. Também permite que os comados tenham acesso à cronômetros, conexões seriais, objetos simulados, entre outros. 
+
+Como motor para executar expressões matemáticas e armazenar variáveis, o interpretador utiliza uma biblioteca externa chamada JEP (Java Expression Parser),  versão 2.4.1 GPL, que possui suporte à expressões logicas e aritméticas, cadeias de caracteres, vetores e pode otimizar determinados tipos de expressões. Assim o interpretador disponibiliza o parser para que os comandos possam resolver suas expressões e mantem um registro das variáveis declaras e seus valores.
+
 # Parser
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/parser.png)
-# Interpretador
 # Sistema de controle
 O sistema de controle utilizado nos robôs simulados no JIFI ou utilzado em projetos baseados em Arduino (RobôF), foi projetado para permitir que múltiplas tarefas sejam realizadas de forma aparantemente simultânea, sem interromper a comunicação do sistema com outros perifericos durante o processamento dos comandos, ações ou ao atualizar os sensores. Isso foi realizado utilizando um escalonador, onde pequenas partes de difententes processos sejam realizadas sequencialmente, passando a impressão de paralelismo.
 # Componentes
