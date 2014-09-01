@@ -5,24 +5,24 @@ Durante a edição do fluxograma é exibido um painel lateral, o qual lista os c
 # Estrutura de um fluxograma
 O principal componente de armazenamento de dados do JIFI é o fluxograma. Cada programa criado no JIFI possui apenas a função principal, que é definida por uma classe própria. A ordem hierárquica dos elementos constituíntes do fluxograma é mostrada na figura a baixo.
 
-![](https://github.com/anderson-/JIFI/blob/master/wiki/imag/doc/diagrama.png)
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/diagrama.png)
 
 Todos os elementos herdam as propriedades da classe procedimento, blocos são definidos como um conjunto de elementos, tanto o elemento responsável pelo laço de repetição quanto o que representa a função principal são fundamentalmente similares aos blocos de comando. O elemento divisor do fluxo, o condicional, é composto por dois blocos distintos, um para cada valor booleano gerado ao avaliar a expressão.
 
 A estrutura em que os comandos são orgranizados dentro do fluxograma define a forma que o interpretador irá executar o programa e quais suas possíveis limitações de desempenho e memória. O fluxograma é construído como um conjunto de comandos e blocos de comandos,  definidos como listas duplamente encadeadas. Cada comando possui a referencia do elemento anterior, posterior e o pai, que indica qual bloco contém o dado elemento.
 
-![](https://github.com/anderson-/JIFI/blob/master/wiki/imag/doc/lista.png)
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/lista.png)
 
 No diagrama acima é apresentado o relacionamento entre os comandos A, B e C, respectivamente, na forma de uma lista duplamente encadeada, assim como encontrados dentro de um bloco de comandos, porém sem mostrar a referencia para o elemento pai, que neste caso seria o bloco formando por esses elementos. Foi escolhido uma lista duplamente encadeada como estrutura de dados padrão dos blocos pois permite que cada elemento acesse o elemento é anterior e posterior ao mesmo, útil ao desenhar o bloco. Utilizando essa estrutura os elementos podem ser acessados sequencialmente em um elemento de bloco ou uma função pode ser percorrida como uma árvore dependendo do contexto (desenho, verificação de variáveis declaradas, otimizações, etc.). 
 
 # Comandos
 
 # Bloco de comandos
-![](https://github.com/anderson-/JIFI/blob/master/wiki/imag/doc/bloco.png)
-![](https://github.com/anderson-/JIFI/blob/master/wiki/imag/doc/condicional.png)
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/bloco.png)
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/condicional.png)
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/imag/doc/função.png)
 # Parser
-![](https://github.com/anderson-/JIFI/blob/master/wiki/imag/doc/parser.png)
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/parser.png)
 # Interpretador
 # Sistema de controle
 # Componentes
