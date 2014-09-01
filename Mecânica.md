@@ -16,5 +16,6 @@ A movimentação é realizada por um kit _Tamiya Dual Motor GearBox_, que conté
 
 As caixas de redução são montadas com redução de 204:1, resultando em uma velocidade máxima, sem carga, de 60 rpm.
 
-<img src="https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/motor.jpg" alt="" height="200">
-<img src="https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/rodas.jpg" alt="" height="200">
+<img src="https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/motor.jpg" alt="" height="150">
+<img src="https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/rodas.jpg" alt="" height="150">
+<img src="https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/apoio.jpg" alt="" height="150">
