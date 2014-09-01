@@ -5,6 +5,7 @@
 - [Eletrônica](https://github.com/anderson-/JIFI/wiki/Eletrônica)
 - [Sensores](https://github.com/anderson-/JIFI/wiki/Sensores)
 - [Comunicação](https://github.com/anderson-/JIFI/wiki/Comunicação)
+- [Como montar](https://github.com/anderson-/JIFI/wiki/Como-montar)
 
 [**Interface de programação (JIFI)**](https://github.com/anderson-/JIFI/wiki/Interface)
 - [Manual de uso](https://github.com/anderson-/JIFI/wiki/Manual-de-Uso-da-Interface)
