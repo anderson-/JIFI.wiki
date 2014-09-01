@@ -11,7 +11,7 @@
 - [Documentação](https://github.com/anderson-/JIFI/wiki/Documentação)
 - [Plugins](https://github.com/anderson-/JIFI/wiki/Plugins)
 
-[**Ensino**](https://github.com/anderson-/JIFI/wiki/Apostila)
+[**Ensino**](https://github.com/anderson-/JIFI/wiki/Ensino)
 
 [**Downloads**](https://github.com/anderson-/JIFI/wiki/Downloads)
 - [Tutoriais](https://github.com/anderson-/JIFI/wiki/Downloads#tutoriais)
