@@ -1,1 +1,0 @@
-A última versão publicada da apostila, datada de 25/03/2014, pode ser baixada de [https://www.dropbox.com/s/bd8r8kp7yo7dmg2/Apostila_Rob%C3%B4F_25.03.2014.pdf](https://www.dropbox.com/s/bd8r8kp7yo7dmg2/Apostila_Rob%C3%B4F_25.03.2014.pdf).
