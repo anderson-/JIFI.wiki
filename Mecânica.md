@@ -8,7 +8,7 @@ O chassi é composto por duas chapas de acrílico de 150 mm de diâmetro, separa
 
 Qualquer espaçador pode ser utilizado, como espaçadores de nylon, latão ou alumínio. O tamanho também não é crucial, 40 mm é o tamanho mínimo. Caso não haja espaçadores prontos disponíveis, outros materiais podem ser adaptados para essa função, como tarugos de acrílico ou nylon, parafusos e porcas, entre outros. Os nossos robôs utilizam dois espaçadores de nylon de 20 mm, para totalizar os 40 mm.
 
-As chapas podem ser encomendadas em qualquer empresa que faça corte a laser em acrílico. Os arquivos necessários para o pedido encontram-se na página de [downloads](https://github.com/anderson-/JIFI/wiki/Downloads#hardware).
+As chapas podem ser encomendadas em qualquer empresa que faça corte a laser em acrílico. Os arquivos necessários para fazer o pedido encontram-se na página de [downloads](https://github.com/anderson-/JIFI/wiki/Downloads#hardware).
 
 ## Motores e rodas
 
