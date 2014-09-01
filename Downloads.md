@@ -10,6 +10,10 @@
 
 ## Hardware
 
+* Chassi
+    - [Diagrama (PDF)](https://github.com/anderson-/JIFI/blob/master/wiki/esquematicos/chassi_3d.pdf?raw=true)
+    - [Arquivo vetorizado (para corte)](https://github.com/anderson-/JIFI/blob/master/wiki/esquematicos/chassi_2d.dwg?raw=true)
+
 * [Lista de componentes](https://github.com/anderson-/JIFI/blob/master/wiki/tutoriais/Lista_de_componentes_-_RoboF_v3.pdf?raw=true)
 
 * Diagramas esquemáticos
