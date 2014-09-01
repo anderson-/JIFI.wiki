@@ -15,16 +15,24 @@ A estrutura em que os comandos são orgranizados dentro do fluxograma define a f
 
 No diagrama acima é apresentado o relacionamento entre os comandos A, B e C, respectivamente, na forma de uma lista duplamente encadeada, assim como encontrados dentro de um bloco de comandos, porém sem mostrar a referencia para o elemento pai, que neste caso seria o bloco formando por esses elementos. Foi escolhido uma lista duplamente encadeada como estrutura de dados padrão dos blocos pois permite que cada elemento acesse o elemento é anterior e posterior ao mesmo, útil ao desenhar o bloco. Utilizando essa estrutura os elementos podem ser acessados sequencialmente em um elemento de bloco ou uma função pode ser percorrida como uma árvore dependendo do contexto (desenho, verificação de variáveis declaradas, otimizações, etc.). 
 
-# Comandos
-
-# Bloco de comandos
-![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/bloco.png)
-![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/condicional.png)
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/função.png)
+
+# Comandos
+O funcionamento interno dos comandos utiliza um sistema de execução que necessita de duas funções para funcionar. `public void begin()` é responsável por inicializar o comando, em seguida `public boolean perform()` indica se o comando foi executado com sucesso, retornando `false` enquanto o comando estiver em execução, uma pausa de aproximadamente 5ms é inserida entre as chamadas desta função até que a mesma retorne `true`, ou uma exceção seja lançada.
+
+## Bloco de comandos
+O JIFI, durante a execução do código, utiliza escopo dinâmico, onde o final do bloco de comandos ou função, indica o fim da vida util dos identificadores (variáveis) declarados dentro do mesmo. Essa técnica foi implementada adicionado-se um comando que marca o final da lista duplamente encadeada, este elemento tem o papel de reiniciar o escopo de nomes de variaveis.
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/bloco.png)
+
+Este método permite a verificação de escopo de forma automática durante a execução, onde uma exceção é lançada caso um estado inválido seja identificado. Laços de repetição também se beneficiam dessa estrutura, que torna simples a construção dos mesmos, durante a chamada da função `public void begin()` o fluxo de execução é direcionado à sub-lista de acordo com o resultado da expreção booleana, e redirecionado ao comando de repetição pelo comando delimitador final.
+
+## Condicional
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/condicional.png)
 # Parser
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/parser.png)
 # Interpretador
 # Sistema de controle
+O sistema de controle utilizado nos robôs simulados no JIFI ou utilzado em projetos baseados em Arduino (RobôF), foi projetado para permitir que múltiplas tarefas sejam realizadas de forma aparantemente simultânea, sem interromper a comunicação do sistema com outros perifericos durante o processamento dos comandos, ações ou ao atualizar os sensores. Isso foi realizado utilizando um escalonador, onde pequenas partes de difententes processos sejam realizadas sequencialmente, passando a impressão de paralelismo.
 # Componentes
 ## Dispositivos
 ## Ações
