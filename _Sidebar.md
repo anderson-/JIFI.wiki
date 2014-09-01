@@ -1,10 +1,10 @@
 [**Home**](https://github.com/anderson-/JIFI/wiki)
 
 [**Robô F**](https://github.com/anderson-/JIFI/wiki/Rob%C3%B4-F)
-- Mecânica
-- Eletrônica
-- Sensores
-- Comunicação
+- [Mecânica](https://github.com/anderson-/JIFI/wiki/Mecânica)
+- [Eletrônica](https://github.com/anderson-/JIFI/wiki/Eletrônica)
+- [Sensores](https://github.com/anderson-/JIFI/wiki/Sensores)
+- [Comunicação](https://github.com/anderson-/JIFI/wiki/Comunicação)
 
 [**Interface de programação (JIFI)**](https://github.com/anderson-/JIFI/wiki/Interface)
 - [Manual de uso](https://github.com/anderson-/JIFI/wiki/Manual-de-Uso-da-Interface)
