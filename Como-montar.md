@@ -10,6 +10,6 @@ Em seguida, coloque os espaçadores e fixe as duas chapas. Na figura abaixo são
 
 ![](https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/chassi_pt2.jpg)
 
-A bateria é fixada na chapa superior com a ajuda de uma abraçadeira Hellermann. Não aperte muito para permitir a remoção da bateria posteriormente.
+A bateria é fixada na chapa superior com a ajuda de uma abraçadeira Hellermann, mas não aperte muito, para permitir a remoção da bateria posteriormente.
 
 ![](https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/chassi_pt3.jpg)
