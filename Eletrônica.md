@@ -1,0 +1,18 @@
+A parte eletrônica foi baseada na plataforma [Arduino](http://arduino.cc/), devido a sua facilidade de uso, ao extenso suporte de sua comunidade e as suas possibilidades de expansão. Uma visão geral é mostrada no digrama em blocos abaixo.
+
+![](https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/DiagramaEletronico.png)
+
+
+## Placas de circuito impresso
+
+O projeto Robô F é composto por cinco placas de circuito impresso:
+
+- **Robô F:** é a placa principal, responsável por ler os sensores, comandar os motores e receber e executar comandos.
+- **Ponte H:** ou driver dos motores, é a placa que faz a interface entre o microcontrolador (baixa potência) e os motores (alta potência), além de ser capaz de inverter o sentido de rotação dos motores.
+- **Sensor de linha:** contém cinco pares de emissores e receptores infravermelhos que, quando posicionados paralelo ao chão, são capazes de detectar diferentes o grau de reflexão do chão. Usualmente é utilizada para detectar uma linha preta em um chão branco.
+- **Encoder:** placa contendo duas chaves ópticas, projetada para ser encaixada entre as engrenagens da caixa de redução e medir a velocidade das rodas. No entanto, devem ser feitos furos nas engrenagens.
+- **Radio base:** é responsável pela comunicação, via rádio, do robô com o PC e não faz parte do robô.
+
+![](https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/pcis.png)
+
+As placas foram desenvolvidas utilizando o software [Eagle](http://www.cadsoftusa.com/). Todos os arquivos, assim como os diagramas esquemáticos em pdf, estão disponíveis na página de [Downloads](https://github.com/anderson-/JIFI/wiki/Downloads).
