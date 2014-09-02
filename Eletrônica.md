@@ -16,3 +16,14 @@ O projeto Robô F é composto por cinco placas de circuito impresso:
 ![](https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/pcis.png)
 
 As placas foram desenvolvidas utilizando o software [Eagle](http://www.cadsoftusa.com/). Todos os arquivos, assim como os diagramas esquemáticos em pdf, estão disponíveis na página de [Downloads](https://github.com/anderson-/JIFI/wiki/Downloads).
+
+## Mapeamento dos pinos
+
+Arduino Uno/Duemilanove  | Robô F
+------------------------ | -------
+D0  | RX
+D1  | TX
+D2  | ENCODER MOTOR 1
+D3  | ENCODER MOTOR 2
+D4  | 
+D4  | 
