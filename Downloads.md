@@ -2,7 +2,7 @@
 
 * [Instruções para montagem das PCIs](https://github.com/anderson-/JIFI/blob/master/wiki/tutoriais/Instrucoes_para_montagem_das_pcis.pdf?raw=true)
 
-* [Como utilizar a interface]()
+* [Como utilizar a interface](https://github.com/anderson-/JIFI/raw/72386f5cea96ecf7b8b414827c102c978bdbcf2a/wiki/tutoriais/Manual%20Interface%20JIFI.pdf)
 
 ## Software
 
