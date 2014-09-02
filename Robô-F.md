@@ -4,4 +4,7 @@ Robô F é uma plataforma robótica de baixo custo, baseada em [Arduino](http://
 
 <p align="center"><img src="https://raw.githubusercontent.com/anderson-/JIFI/master/wiki/imagens/modelo3d_frente_legenda.png" alt="" width="80%"></p>
 
-O Robô F é um projeto de hardware e software livre, ou seja, todo o material necessário para reproduzí-lo é disponíbilizado gratuitamente. Informações específicas podem ser acessadas pelo menu lateral. Diagramas esquemáticos, bibliotecas e tutoriais encontram-se na página de [Downloads](https://github.com/anderson-/JIFI/wiki/Downloads).
+Informações específicas podem ser acessadas pelo menu lateral. Diagramas esquemáticos, bibliotecas e tutoriais encontram-se na página de [Downloads](https://github.com/anderson-/JIFI/wiki/Downloads).
+
+
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/br/"><img alt="icença Creative Commons" style="border-width:0" src="https://raw.githubusercontent.com/anderson-/JIFI/wiki/wiki/imagens/cc-by-sa.png" /></a><br />O Robô F está licenciado com uma Licença <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/br/">Creative Commons Atribuição-CompartilhaIgual 3.0 Brasil</a>.
