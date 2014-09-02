@@ -18,7 +18,7 @@ Existem diversas formas de resolver cada exercício, o professor deve saber como
 Nos problemas mais complexos que usam o robô físico, as variações devido devem ser conhecidas...
 
 ###Metodologia de ensino/aprendizagem
-Clique AQUI para ler a metodologia!
+Clique [AQUI](https://github.com/anderson-/JIFI/raw/master/wiki/tutoriais/Metodologia%20de%20Ensino%20para%20Oficinas%20Rob%C3%B4FUN.pdf) para ler a metodologia!
 
 ### Em construção
 Diversos problemas resolvidos são disponibilizados junto ao ambiente de programação
