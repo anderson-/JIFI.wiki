@@ -21,9 +21,23 @@ As placas foram desenvolvidas utilizando o software [Eagle](http://www.cadsoftus
 
 Arduino Uno/Duemilanove  | Robô F
 ------------------------ | -------
-D0  | RX
-D1  | TX
-D2  | ENCODER MOTOR 1
-D3  | ENCODER MOTOR 2
-D4  | 
-D4  | 
+D0   | RX
+D1   | TX
+D2   | ENCODER MOTOR A
+D3#  | ENCODER MOTOR B
+D4   | DEMUX SEL A
+D5#  | MOTOR A1
+D6#  | MOTOR A2
+D7   | RADIO CE
+D8   | RADIO CSN
+D9#  | MOTOR B1
+D10# | MOTOR B2
+D11# | MOSI
+D12  | MISO
+D13  | SCK
+A0   | DEMUX IN/OUT
+A1   | DEMUX SEL B
+A2   | DEMUX SEL C
+A3   | SENS. DISTÂNCIA
+A4   | SDA
+A5   | SCL
