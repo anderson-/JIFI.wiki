@@ -1,7 +1,5 @@
 O ambiente de programação do RoboF visa ser familiar a desenvolvedores de software experientes e também intuitivo para quem está iniciando a programar. Os slides listados abaixo propõem uma sequência de tópicos a serem abordados durante as aulas. Evidentemente, cada turma tem um ritmo, para isto diversos exercícios extras existem para reforçar etapas necessárias.
 
-## Metodologia de Ensino-Aprendizagem
-
 ## Material Didático
 
 **[Apostila RoboF 25/03/2014](https://www.dropbox.com/s/bd8r8kp7yo7dmg2/Apostila_Rob%C3%B4F_25.03.2014.pdf)**
