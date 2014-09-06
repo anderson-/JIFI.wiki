@@ -41,15 +41,29 @@ Como motor para executar expressões matemáticas e armazenar variáveis, o inte
 # Parser
 ![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/parser.png)
 # Sistema de controle
-O sistema de controle utilizado nos robôs simulados no JIFI ou utilzado em projetos baseados em Arduino (RobôF), foi projetado para permitir que múltiplas tarefas sejam realizadas de forma aparantemente simultânea, sem interromper a comunicação do sistema com outros perifericos durante o processamento dos comandos, ações ou ao atualizar os sensores. Isso foi realizado utilizando um escalonador, onde pequenas partes de difententes processos sejam realizadas sequencialmente, passando a impressão de paralelismo.
+
+O sistema de controle utilizado nos robôs simulados no JIFI ou utilzado em projetos baseados em Arduino (RobôF), foi projetado para permitir que múltiplas tarefas sejam realizadas de forma aparantemente simultânea, sem interromper a comunicação do sistema com outros perifericos durante o processamento dos comandos, ações ou ao atualizar os sensores. Isso foi realizado utilizando um escalonador, onde pequenas partes de diferentes processos sejam realizadas sequencialmente, passando a impressão de paralelismo.
+
 # Componentes
+
+Existem três tipos de componentes diferente que constituem o sistema de controle, cada um com uma função especifica: Dispositivos representam sensores e atuadores, ações executam algum algoritmo utilizando recursos do sistema de modo paralelo e as conexões são utilizadas para receber/enviar mensagens de controle/status para outros sistemas.
+
 ## Dispositivos
 ## Ações
 ## Conexões
-# Protocolo
 # Suporte a Arduino e a outros sistemas microcontrolados
+
+O JIFI, apesar de possuir um simulador, foi desenvolvido para trabalhar com um robô real, baseado em Arduino, chamado Robô F. A comunicação é feita sem fio utilizando módulos [nrf24l01](http://blog.iteadstudio.com/wp-content/uploads/image/2010_05/nrf24l01-wireless-module-with-arduino_1.jpg), um que utiliza um Arduino para se comunicar com um computador e outro integrado ao robô.
+
+A descrição técnica do protocolo encontra-se na página [Comunicação](https://github.com/anderson-/JIFI/wiki/Comunica%C3%A7%C3%A3o).
+
 # Simulação
 ## ambiente e percepção
+
+
+## Visão geral
+
+![](https://github.com/anderson-/JIFI/blob/master/wiki/img/doc/oldsimulator.png)
 
 # Próximos passos
 
